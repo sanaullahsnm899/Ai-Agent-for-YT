@@ -1,11 +1,11 @@
 # 🎮 AI Agent for YouTube Channel
 
-An AI-powered growth tool for the **GAMER S** Free Fire Pakistan YouTube channel.
+An AI-powered growth tool for YouTube channel.
 
 ## Features
 - ⚡ Title Optimizer — turns weak titles into viral SEO-ready alternatives
 - 📅 7-Day Content Planner — full weekly upload schedule with hooks & tags
-- 🔑 SEO Keywords — Free Fire Pakistan keyword bank
+- 🔑 SEO Keywords
 - ⚡ Quick Wins — actionable growth tips
 
 ## Tech Stack
